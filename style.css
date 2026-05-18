@@ -1,0 +1,76 @@
+/* style.css */
+/* my MMP100 website */
+
+
+body {
+    background-color: #f5ecd9;
+    color: #3a2718;
+    font-family: 'Patrick Hand', cursive;
+    font-size: 22px;
+    margin: 30px;
+}
+
+
+.container {
+    width: 680px;
+    max-width: 100%;
+    margin: auto;
+    background-color: #fdf6e4;
+    padding: 30px;
+    border: 1px solid #c45a3c;
+}
+
+
+h1 {
+    font-family: 'Caveat', cursive;
+    color: #c45a3c;
+    font-size: 56px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+
+.subtitle {
+    text-align: center;
+    color: #5a7a4a;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+
+p {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+
+a {
+    color: #5a7a4a;
+}
+
+
+img {
+    width: 100%;
+    border: 2px solid #3a2718;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+
+.citation {
+    font-size: 16px;
+    font-style: italic;
+    color: #5a7a4a;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+hr {
+    border: none;
+    border-top: 2px dashed #c45a3c;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
